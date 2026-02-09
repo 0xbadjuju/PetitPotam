@@ -127,7 +127,6 @@ namespace PetitPotam.CSharp
                 if (status != RPC_S_OK)
                 {
                     Console.WriteLine("Error in RpcStringBindingComposeW");
-                    PrintWin32Error((int)status);
                     return IntPtr.Zero;
                 }
 
@@ -135,7 +134,6 @@ namespace PetitPotam.CSharp
                 if (status != RPC_S_OK)
                 {
                     Console.WriteLine("Error in RpcBindingFromStringBindingW");
-                    PrintWin32Error((int)status);
                     return IntPtr.Zero;
                 }
 
@@ -152,7 +150,6 @@ namespace PetitPotam.CSharp
                 if (status != RPC_S_OK)
                 {
                     Console.WriteLine("Error in RpcBindingSetAuthInfoW");
-                    PrintWin32Error((int)status);
                     RpcBindingFree(ref binding);
                     return IntPtr.Zero;
                 }

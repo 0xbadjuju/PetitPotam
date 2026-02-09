@@ -39,6 +39,11 @@
     <Compile Include="Program.cs" />
     <Compile Include="RpcBinding.cs" />
     <Compile Include="EfsRpcClient.cs" />
+    <Compile Include="EfsRpcNdr.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="EfsTypeFormat.bin" />
+    <EmbeddedResource Include="EfsProcFormat.bin" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

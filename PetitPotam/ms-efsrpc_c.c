@@ -2690,5 +2690,14 @@ static const MIDL_STUB_DESC efsrpc_StubDesc =
 #endif
 
 
+/* Export for one-time extraction of format strings into C# embedded resources */
+void EfsStub_GetFormatStrings(const unsigned char** pType, unsigned int* typeLen, const unsigned char** pProc, unsigned int* procLen)
+{
+    if (pType) *pType = ms2Defsrpc__MIDL_TypeFormatString.Format;
+    if (typeLen) *typeLen = TYPE_FORMAT_STRING_SIZE;
+    if (pProc) *pProc = ms2Defsrpc__MIDL_ProcFormatString.Format;
+    if (procLen) *procLen = PROC_FORMAT_STRING_SIZE;
+}
+
 #endif /* !defined(_M_IA64) && !defined(_M_AMD64) && !defined(_ARM_) */
 
