@@ -1,0 +1,9 @@
+LIBRARY PetitPotam.EfsStub
+EXPORTS
+    EfsRpcOpenFileRaw
+    EfsRpcEncryptFileSrv
+    EfsRpcDecryptFileSrv
+    EfsRpcQueryUsersOnFile
+    EfsRpcQueryRecoveryAgents
+    EfsRpcRemoveUsersFromFile
+    EfsRpcAddUsersToFile
