@@ -4,13 +4,12 @@
     <RootNamespace>PetitPotam.CSharp</RootNamespace>
     <AssemblyName>PetitPotam</AssemblyName>
     <OutputType>Library</OutputType>
-    <PlatformTarget>x86</PlatformTarget>
     <Deterministic>true</Deterministic>
     <LangVersion>latest</LangVersion>
 
     <!-- NuGet package metadata -->
     <PackageId>PetitPotam</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>PetitPotam contributors</Authors>
     <Description>C# library for EFS RPC coercion (PetitPotam). Port of the original C++ PetitPotam by topotam. Use from your application to trigger NTLM authentication from a target to a capture server.</Description>
     <PackageTags>petitpotam;efs;rpc;ntlm;coercion;windows</PackageTags>
